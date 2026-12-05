@@ -1,0 +1,32 @@
+{
+  "project": "RobotSimulator network server v8",
+  "dataset_schema": "4.3",
+  "dataset_id": "788edb998a491b00b3a037f1",
+  "scenarios": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "variants_per_scenario": 4,
+  "videos_fully_decoded": 24,
+  "frames_decoded": 4320,
+  "ground_truth_records_verified": 4320,
+  "resolution_px": [
+    640,
+    480
+  ],
+  "fps": 30.0,
+  "video_seconds": 6.0,
+  "full_dataset_validation": "PASS",
+  "integration_tests": {
+    "test_module": "test_server.py",
+    "passed": 12,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "simulator_video_data_changed": false,
+  "metadata_change": "Updated one stale textual dynamic-strength field, from the obsolete varying formula to 1.0 constant"
+}
